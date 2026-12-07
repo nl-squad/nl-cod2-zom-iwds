@@ -31,7 +31,6 @@ Configure()
 	blanco\config::setKillstreakLevelForMap("mp_sx", level.killstreakEasyLevel);
 	blanco\config::setKillstreakLevelForMap("mp_blocks", level.killstreakMediumLevel);
 	blanco\config::setKillstreakLevelForMap("mp_fakhre", level.killstreakMediumLevel);
-	blanco\config::setKillstreakLevelForMap("mp_kjoa", level.killstreakMediumLevel);
 	blanco\config::setKillstreakLevelForMap("mp_newcastle", level.killstreakMediumLevel);
 	blanco\config::setKillstreakLevelForMap("mp_starter", level.killstreakMediumLevel);
 	blanco\config::setKillstreakLevelForMap("mp_tale", level.killstreakMediumLevel);
