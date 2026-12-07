@@ -1,0 +1,4 @@
+name,sequence,probability,file,vol_min,vol_max,vol_mod,pitch_min,pitch_max,dist_min,dist_max,channel,type,loop
+nl_nuke_call,,,nuke/nuke_call.wav,1,1,,,,1000000,,auto,loaded,
+nl_nuke_beep,,,nuke/nuke_beep.wav,1,1,,,,1000000,,auto,loaded,
+nl_nuke_explosion,,,nuke/nuke_explosion.wav,1,1,,,,1000000,,auto,loaded,

@@ -53,6 +53,7 @@
 		NL_TILE(ORIGIN_T11, "29", "hover_29", "tp29", "Shadow Escape", "", "nl_hud_pe29")
 		NL_TILE(ORIGIN_T12, "4", "hover_4", "tp4", "Ghost", "", "nl_hud_pe4")
 		NL_TILE(ORIGIN_T13, "6", "hover_6", "tp6", "Hardline", "", "nl_hud_pe6")
+		NL_TILE(ORIGIN_T14, "30", "hover_30", "tp30", "Steady Hand", "", "nl_hud_pe30")
 
 		NL_INFO(40 388)
 		NL_FOOTER

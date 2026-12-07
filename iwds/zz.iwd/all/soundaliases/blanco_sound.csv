@@ -107,7 +107,6 @@ nazi_end,,,nazi/nazi_end.mp3,1,1,,,,1000000,,auto,streamed,
 nazi_zombie,,,nazi/nazi_zombie.mp3,1,1,,,,1000000,,auto,streamed,
 
 #Nuke
-bip,,,nuke/bip.mp3,1,1,,,,1000000,,auto,streamed,nonlooping
 nuke_presskey,,,nuke/nuke_presskey.mp3,1,1,,,,1000000,,auto,streamed
 
 #Powerups

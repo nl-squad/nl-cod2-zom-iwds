@@ -69,6 +69,7 @@ Configure()
 	level.perks_shadowEscape = blanco\config::addNewPerk(29, "tactical", "Shadow Escape", 224, "nl_hud_pe29", "Teleports to a Random Bot Hunter once per life when Bashed or by pressing ^3J");
 	level.perks_ghost = blanco\config::addNewPerk(4, "tactical", "Ghost", 264, "nl_hud_pe4", "Adds 5 seconds of Invi & Removes Star overhead");
 	level.perks_hardline = blanco\config::addNewPerk(6, "tactical", "Hardline", 304, "nl_hud_pe6", "Reduces a number of Required Kills for a Killstreak by 15 percent");
+	level.perks_steadyHand = blanco\config::addNewPerk(30, "tactical", "Steady Hand", 344, "nl_hud_pe30", "Disables Camera Shake from Explosions");
 	// Random must be last
 	level.perks_randomTactical = blanco\config::addNewPerk(19, "tactical", "Random Tactical", 84, "nl_hud_pe19", "Selects a random Tactical Perk (including locked ones)");
 	
