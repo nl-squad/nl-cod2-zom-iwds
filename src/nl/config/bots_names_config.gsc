@@ -88,7 +88,7 @@ Configure()
     a[a.size] = "^^99Jeffrey Epstein";
     a[a.size] = "^^11PAT^^33RYCZ^^22ESKO";
     a[a.size] = "^^11Sgt.Randall^^44|AD|";
-    a[a.size] = "x|MonteCasino|x;
+    a[a.size] = "x|MonteCasino|x";
     a[a.size] = "Jacek Muranski (postac znana)";
     a[a.size] = "^^44|^^99Grzegorz Braun^^44|";
     a[a.size] = "^1Yeronimo";
