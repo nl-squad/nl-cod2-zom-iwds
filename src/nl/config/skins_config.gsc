@@ -112,13 +112,13 @@ Configure()
     enableSkinForPurchase(22, 5000, "Daryl Dixon");
     hunterSkin(41, "usa_seal", "oma_usa_seal", "viewhand_usmc_mw2", "american");
     enableSkinForPurchase(41, 10000, "USA Seal");
-	hunterSkin(50, "nl_jumper_robocop", "nl_jumper_robocop", "viewhands_usmc", "american");
+	hunterSkin(50, "robocop", "nl_jumper_robocop", "viewhands_usmc", "american");
     enableSkinForPurchase(50, 10000, "RoboCop");
-	hunterSkin(51, "nl_jumper_tommygta", "nl_jumper_tommygta", "viewmodel_hands_british_bare", "american");
+	hunterSkin(51, "tommy_vercetti", "nl_jumper_tommygta", "viewmodel_hands_british_bare", "american");
     enableSkinForPurchase(51, 10000, "Tommy Vercetti");
-	hunterSkin(52, "nl_jumper_deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
+	hunterSkin(52, "deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
     enableSkinForPurchase(52, 15000, "Dead Space");
-	hunterSkin(53, "nl_jumper_predator", "nl_jumper_predator", "viewhand_usmc_mw2", "american");
+	hunterSkin(53, "predator", "nl_jumper_predator", "viewhand_usmc_mw2", "american");
     enableSkinForPurchase(53, 20000, "Predator");
 	
 	hunterSkin(31, "nl_yellow", "nl_yellow", "viewmodel_hands_yellow", "american", americanHeads, "helmet_yellow_nl");
