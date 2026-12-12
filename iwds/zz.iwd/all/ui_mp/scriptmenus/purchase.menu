@@ -14,6 +14,8 @@
 #define ORIGIN_KR9				400 240
 #define ORIGIN_KR10				520 240
 
+#define ORIGIN_KR11				40 360
+
 #define ORIGIN_EXIT				40 432
 #define ORIGIN_INFO				400 415
 #define ORIGIN_NLT				245 16
