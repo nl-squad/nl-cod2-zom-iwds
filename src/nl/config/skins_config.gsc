@@ -144,7 +144,7 @@ Configure()
 	hunterSkin(23, "santa", "zk_santa_claus", "viewmodel_hands_german", "american");
     level.NEXUS_SKIN_ID = hunterSkin(24, "british_normandy_price", "playerbody_british_normandy02", "viewmodel_hands_british", "british", "head_british_price");
 	hunterSkin(35, "nl_officer", "iwx_hoekch", "viewmodel_hands_german", "german");
-	enableSkinForAdminPower(35, 80);
+	enableSkinForAdminPower(35, 30);
 	hunterSkin(50, "robocop", "nl_jumper_robocop", "viewhands_usmc", "american");
 	enableSkinForAdminPower(50, 100);	
 	hunterSkin(53, "predator", "nl_jumper_predator", "viewhand_usmc_mw2", "american");
@@ -188,8 +188,8 @@ Configure()
 	enableBotHunterSkinSelection(33, 1);
 	enableBotHunterSkinSelection(34, 1);
 	enableBotHunterSkinSelection(41, 1);
-	enableBotHunterSkinSelection(50, 1);
 	enableBotHunterSkinSelection(51, 1);
+	enableBotHunterSkinSelection(52, 1);
 }
 
 // Helper functions
