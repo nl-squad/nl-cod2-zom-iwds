@@ -112,12 +112,10 @@ Configure()
     enableSkinForPurchase(22, 5000, "Daryl Dixon");
     hunterSkin(41, "usa_seal", "oma_usa_seal", "viewhand_usmc_mw2", "american");
     enableSkinForPurchase(41, 10000, "USA Seal");
-	hunterSkin(50, "robocop", "nl_jumper_robocop", "viewhands_usmc", "american");
-    enableSkinForPurchase(50, 10000, "RoboCop");
 	hunterSkin(51, "tommy_vercetti", "nl_jumper_tommygta", "viewmodel_hands_british_bare", "american");
-    enableSkinForPurchase(51, 15000, "Tommy Vercetti");
+    enableSkinForPurchase(51, 10000, "Tommy Vercetti");
 	hunterSkin(52, "deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
-    enableSkinForPurchase(52, 20000, "Dead Space");
+    enableSkinForPurchase(52, 15000, "Dead Space");
 	
 	hunterSkin(31, "nl_yellow", "nl_yellow", "viewmodel_hands_yellow", "american", americanHeads, "helmet_yellow_nl");
     enableSkinForPurchase(31, 2500, "American Ranger ^3Yellow");
@@ -147,6 +145,8 @@ Configure()
     level.NEXUS_SKIN_ID = hunterSkin(24, "british_normandy_price", "playerbody_british_normandy02", "viewmodel_hands_british", "british", "head_british_price");
 	hunterSkin(35, "nl_officer", "iwx_hoekch", "viewmodel_hands_german", "german");
 	enableSkinForAdminPower(35, 80);
+	hunterSkin(50, "robocop", "nl_jumper_robocop", "viewhands_usmc", "american");
+	enableSkinForAdminPower(50, 100);	
 	hunterSkin(53, "predator", "nl_jumper_predator", "viewhand_usmc_mw2", "american");
 	enableSkinForAdminPower(53, 101);
 

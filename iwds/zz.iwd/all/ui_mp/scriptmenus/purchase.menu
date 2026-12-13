@@ -25,77 +25,85 @@
 #define ORIGIN_TAB5				424 60
 #define ORIGIN_TAB6				520 60
 
-
 #ifndef PURCHASE
 #define PURCHASE(_tab, _origin, _dvar, _background_active, _background_nonactive, _text, _action, _price) \
-        itemDef \
-        { \
-            name            _tab \
-            style           WINDOW_STYLE_SHADER \
-            rect            5 5 70 70 0 0 \
-            origin          _origin \
-            background      _background_active \
-            dvartest        _dvar \
-            showDvar        { "1" } \
-            visible         1 \
-            decoration \
-        } \
-        itemDef \
-        { \
-            name            _tab \
-            style           WINDOW_STYLE_SHADER \
-            rect            5 5 70 70 0 0 \
-            origin          _origin \
-            background      _background_nonactive \
-            dvartest        _dvar \
-            hideDvar        { "1" } \
-            visible         1 \
-            decoration \
-        } \
-        itemDef \
-        { \
-            name            _tab \
-            type            ITEM_TYPE_BUTTON \
-            rect            0 0 80 80 0 0 \
-            origin          _origin \
-            border          1 \
-            bordercolor     0.5 0.5 0.5 0.25 \
-            style           WINDOW_STYLE_FILLED \
-            visible         1 \
-            textscale       .17 \
-            textalignx      2 \
-            textaligny      77 \
-            text            _text \
-            mouseEnter \
-            { \
-                scriptMenuResponse "hover:" ## _action; \
-                setcolor bordercolor 0.8 0.8 0.8 0.6 \
-            } \
-            mouseExit \
-            { \
-                setcolor bordercolor 0.5 0.5 0.5 0.25 \
-            } \
-            action \
-            { \
-                play "mouse_click"; \
-                scriptMenuResponse "click:" ## _action; \
-            } \
-        } \
-        itemDef \
-        { \
-            name            _tab \
-            type            ITEM_TYPE_TEXT \
-            rect            77 10 0 0 0 0 \
-            origin          _origin \
-            forecolor       .976 .624 .22 1 \
-            textscale       .17 \
-            textalign       ITEM_ALIGN_RIGHT \
-            text            _price \
-            visible         1 \
-            decoration \
-        }
+		itemDef \
+		{ \
+			name			_tab \
+			style			WINDOW_STYLE_FILLED \
+			rect			2 2 78 78 0 0 \
+			origin			_origin \
+			backcolor		0 0 0 0.6 \
+			visible			0 \
+			decoration \
+		} \
+		itemDef \
+		{ \
+			name			_tab \
+			style			WINDOW_STYLE_SHADER \
+			rect			5 5 70 70 0 0 \
+			origin			_origin \
+			background		_background_active \
+			dvartest		_dvar \
+			showDvar		{ "1" } \
+			visible			1 \
+			decoration \
+		} \
+		itemDef \
+		{ \
+			name			_tab \
+			style			WINDOW_STYLE_SHADER \
+			rect			5 5 70 70 0 0 \
+			origin			_origin \
+			background		_background_nonactive \
+			dvartest		_dvar \
+			hideDvar		{ "1" } \
+			visible			1 \
+			decoration \
+		} \
+		itemDef \
+		{ \
+			name			_tab \
+			type			ITEM_TYPE_BUTTON \
+			rect			0 0 80 80 0 0 \
+			origin			_origin \
+			border			1 \
+			bordercolor		0.5 0.5 0.5 0.25 \
+			style			WINDOW_STYLE_FILLED \
+			visible			1 \
+			textscale		.17 \
+			textalignx		2 \
+			textaligny		77 \
+			text			_text \
+			mouseEnter \
+			{ \
+            	scriptMenuResponse "hover:" ## _action; \
+				setcolor bordercolor 0.8 0.8 0.8 0.6 \
+			} \
+			mouseExit \
+			{ \
+				setcolor bordercolor 0.5 0.5 0.5 0.25 \
+			} \
+			action \
+			{ \
+				play "mouse_click"; \
+            	scriptMenuResponse "click:" ## _action; \
+			} \
+		} \
+		itemDef \
+		{ \
+			name			_tab \
+			type			ITEM_TYPE_TEXT \
+			rect			77 10 0 0 0 0 \
+			origin			_origin \
+			forecolor		.976 .624 .22 1 \
+			textscale		.17 \
+			textalign 		ITEM_ALIGN_RIGHT \
+			text			_price \
+			visible			1 \
+			decoration \
+		}
 #endif
-
 
 #ifndef PURCHASEWIDE
 #define PURCHASEWIDE(_tab, _origin, _dvar, _background_active, _background_nonactive, _text, _action, _price) \
@@ -401,10 +409,9 @@
 		PURCHASE("tab6", ORIGIN_KR4, "joker", "nl_char_joker", "nl_kutka", "Joker", "18", "7 500")
 		PURCHASE("tab6", ORIGIN_KR5, "vodka", "nl_char_vodka", "nl_kutka", "Vodka", "14", "7 500")
 		PURCHASE("tab6", ORIGIN_KR6, "niko", "nl_char_niko", "nl_kutka", "Niko Bellic", "20", "10 000")
-		PURCHASE("tab6", ORIGIN_KR7, "robocop", "nl_char_robocop", "nl_kutka", "RoboCop", "50", "10 000")
-		PURCHASE("tab6", ORIGIN_KR8, "masterchief", "nl_char_masterchief", "nl_kutka", "Master Chief", "21", "15 000")
-		PURCHASE("tab6", ORIGIN_KR9, "tommy_vercetti", "nl_char_tommy_vercetti", "nl_kutka", "Tommy Vercetti", "51", "15 000")
-		PURCHASE("tab6", ORIGIN_KR10, "deadspace", "nl_char_deadspace", "nl_kutka", "Dead Space", "52", "20 000")
+		PURCHASE("tab6", ORIGIN_KR7, "tommy_vercetti", "nl_char_tommy_vercetti", "nl_kutka", "Tommy Vercetti", "51", "10 000")
+		PURCHASE("tab6", ORIGIN_KR8, "deadspace", "nl_char_deadspace", "nl_kutka", "Dead Space", "52", "15 000")
+		PURCHASE("tab6", ORIGIN_KR9, "masterchief", "nl_char_masterchief", "nl_kutka", "Master Chief", "21", "15 000")
 		
 		itemDef
 		{
