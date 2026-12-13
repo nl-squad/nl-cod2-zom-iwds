@@ -14,8 +14,6 @@
 #define ORIGIN_KR9				400 240
 #define ORIGIN_KR10				520 240
 
-#define ORIGIN_KR11				40 360
-
 #define ORIGIN_EXIT				40 432
 #define ORIGIN_INFO				400 415
 #define ORIGIN_NLT				245 16
@@ -412,12 +410,10 @@
 		PURCHASE("tab6", ORIGIN_KR5, "vodka", "nl_char_vodka", "nl_kutka", "Vodka", "14", "7 500")
 		PURCHASE("tab6", ORIGIN_KR6, "niko", "nl_char_niko", "nl_kutka", "Niko Bellic", "20", "10 000")
 		PURCHASE("tab6", ORIGIN_KR7, "robocop", "nl_char_robocop", "nl_kutka", "RoboCop", "50", "10 000")
-		PURCHASE("tab6", ORIGIN_KR8, "tommy_vercetti", "nl_char_tommy_vercetti", "nl_kutka", "Tommy Vercetti", "51", "10 000")
-		PURCHASE("tab6", ORIGIN_KR9, "deadspace", "nl_char_deadspace", "nl_kutka", "Dead Space", "52", "15 000")
-		PURCHASE("tab6", ORIGIN_KR10, "masterchief", "nl_char_masterchief", "nl_kutka", "Master Chief", "21", "15 000")
-		PURCHASE("tab6", ORIGIN_KR11, "predator", "nl_char_predator", "nl_kutka", "Predator", "53", "20 000")
-
-
+		PURCHASE("tab6", ORIGIN_KR8, "masterchief", "nl_char_masterchief", "nl_kutka", "Master Chief", "21", "15 000")
+		PURCHASE("tab6", ORIGIN_KR9, "tommy_vercetti", "nl_char_tommy_vercetti", "nl_kutka", "Tommy Vercetti", "51", "15 000")
+		PURCHASE("tab6", ORIGIN_KR10, "deadspace", "nl_char_deadspace", "nl_kutka", "Dead Space", "52", "20 000")
+		
 		itemDef
 		{
 			type			ITEM_TYPE_TEXT
