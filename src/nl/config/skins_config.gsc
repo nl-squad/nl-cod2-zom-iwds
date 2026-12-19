@@ -140,8 +140,8 @@ Configure()
 	
 	hunterSkin(52, "deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
     DeadSpaceLogins[0] = "DUSZA";
-    DeadSpaceLogins[1] = "Vegarin";
-    DeadSpaceLogins[2] = "zieqa";
+    DeadSpaceLogins[1] = "zieqa";
+    DeadSpaceLogins[2] = "Vegarin";
     DeadSpaceLogins[3] = "Mynek";
     DeadSpaceLogins[4] = "NATRIX";
     DeadSpaceLogins[5] = "Black";
