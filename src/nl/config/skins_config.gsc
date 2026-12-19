@@ -114,8 +114,6 @@ Configure()
     enableSkinForPurchase(41, 10000, "USA Seal");
 	hunterSkin(51, "tommy_vercetti", "nl_jumper_tommygta", "viewmodel_hands_british_bare", "american");
     enableSkinForPurchase(51, 10000, "Tommy Vercetti");
-	hunterSkin(52, "deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
-    enableSkinForPurchase(52, 15000, "Dead Space");
 	
 	hunterSkin(31, "nl_yellow", "nl_yellow", "viewmodel_hands_yellow", "american", americanHeads, "helmet_yellow_nl");
     enableSkinForPurchase(31, 2500, "American Ranger ^3Yellow");
@@ -138,7 +136,21 @@ Configure()
     omaNanoSuitLogins[7] = "MegaRollo";
     omaNanoSuitLogins[8] = "lidas";
     omaNanoSuitLogins[9] = "Jrp24";
-    enableSkinForLogins(45, omaNanoSuitLogins, "This skin is only for Annual Achievement holders.");
+    enableSkinForLogins(45, omaNanoSuitLogins, "This skin is only for Annual Achievement holders");
+	
+	hunterSkin(52, "deadspace", "nl_jumper_deadspace", "viewhands_usmc", "american");
+    DeadSpaceLogins[0] = "DUSZA";
+    DeadSpaceLogins[1] = "Vegarin";
+    DeadSpaceLogins[2] = "zieqa";
+    DeadSpaceLogins[3] = "Mynek";
+    DeadSpaceLogins[4] = "NATRIX";
+    DeadSpaceLogins[5] = "Black";
+    DeadSpaceLogins[6] = "blow";
+    DeadSpaceLogins[7] = "adrien";
+    DeadSpaceLogins[8] = "arno";
+    DeadSpaceLogins[9] = "avard";
+    enableSkinForLogins(52, DeadSpaceLogins, "This skin is only for the Map Creators");
+
 
     level.SKINS_patron = hunterSkin(12, "terminator", "iwx_mesterch", "viewmodel_hands_british", "american");
 	hunterSkin(23, "santa", "zk_santa_claus", "viewmodel_hands_german", "american");
