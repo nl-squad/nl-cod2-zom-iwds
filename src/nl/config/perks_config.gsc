@@ -63,11 +63,11 @@ Configure()
 	level.perks_gambler = blanco\config::addNewPerk(11, "tactical", "Gambler", 64, "nl_hud_pe11", "Improves Top-item Chances in Care Pack, HQ, and MysteryBox");
 	level.perks_assistHand = blanco\config::addNewPerk(13, "tactical", "Assist Hand", 104, "nl_hud_pe13", "Doubles Money for Assists");
 	level.perks_sprint = blanco\config::addNewPerk(16, "tactical", "Sprint", 124, "nl_hud_pe16", "Allows Sprinting by holding the ^3F ^7button");
-	level.perks_sharpshooter = blanco\config::addNewPerk(18, "tactical", "Sharpshooter", 144, "nl_hud_pe18", "Increases Money for Kills with Snipers by 50 percent");
+	level.perks_sharpshooter = blanco\config::addNewPerk(18, "tactical", "Sharpshooter", 144, "nl_hud_pe18", "Increases Money for Kills with M1903 Springfield, Barrett M82, Golden Kar98k and Crossbow by 50 percent");
 	level.perks_shadowEscape = blanco\config::addNewPerk(29, "tactical", "Shadow Escape", 164, "nl_hud_pe29", "Teleports to a Random Bot Hunter once per life when Bashed or by pressing ^3J");
-	level.perks_heavyFire = blanco\config::addNewPerk(24, "tactical", "Heavy Fire", 184, "nl_hud_pe24", "Increases Money for Kills with LMG by 40 percent");
+	level.perks_heavyFire = blanco\config::addNewPerk(24, "tactical", "Heavy Fire", 184, "nl_hud_pe24", "Increases Money for Kills with M1918 BAR, DP-28, RPK-74, M249 SAW & RPD by 40 percent");
 	level.perks_ghost = blanco\config::addNewPerk(4, "tactical", "Ghost", 214, "nl_hud_pe4", "Adds 5 seconds of Invi & Removes Star overhead");
-	level.perks_precisionFire = blanco\config::addNewPerk(23, "tactical", "Precision Fire", 244, "nl_hud_pe23", "Increases Money for Kills with Semi-Auto by 40 percent");
+	level.perks_precisionFire = blanco\config::addNewPerk(23, "tactical", "Precision Fire", 244, "nl_hud_pe23", "Increases Money for Kills with G3, FAL, Mk14 EBR & Tesla Gun by 40 percent");
 	level.perks_rich = blanco\config::addNewPerk(5, "tactical", "Rich", 274, "nl_hud_pe5", "Increases Money for Kills with Weapons by 30 percent");
 	level.perks_hardline = blanco\config::addNewPerk(6, "tactical", "Hardline", 304, "nl_hud_pe6", "Reduces a number of Required Kills for a Killstreak by 15 percent");
 	// Random must be last
