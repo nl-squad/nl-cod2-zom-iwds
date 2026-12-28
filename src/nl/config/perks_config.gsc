@@ -83,7 +83,7 @@ Configure()
 	level.perks_escape = blanco\config::addNewPerk(8, "combat", "Escape", 172, "nl_hud_pe8", "Provides 10 seconds of Spawn Protection");
 	level.perks_immortal = blanco\config::addNewPerk(9, "combat", "Immortal", 192, "nl_hud_pe9", "Reduces Damage received from own Explosives by 95 percent");
 	level.perks_brothersInArms = blanco\config::addNewPerk(26, "combat", "Brothers in Arms", 222, "nl_hud_pe26", "Increases Weapon Damage by 25 percent if at least 4 other Hunters are Alive");
-	level.perks_fireEnthusiast = blanco\config::addNewPerk(28, "combat", "Fire Enthusiast", 252, "nl_hud_pe28", "Increases Fire Damage by 3 percent");
+	level.perks_fireEnthusiast = blanco\config::addNewPerk(28, "combat", "Fire Enthusiast", 252, "nl_hud_pe28", "Increases Fire Damage by 33 percent");
 	level.perks_assaultExtension = blanco\config::addNewPerk(15, "combat", "Assault Extension", 282, "nl_hud_pe15", "Doubles Browning MG & Sentry Gun time + Adds 1 Raptor's rocket");
 	level.perks_explodeBullets = blanco\config::addNewPerk(17, "combat", "Explode Bullets", 312, "nl_hud_pe17", "Provides a 3 percent chance for Bullets to Explode");
 	// Random must be last
